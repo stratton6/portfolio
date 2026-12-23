@@ -1,0 +1,105 @@
+{
+  "profile": {
+    "name": "Elisha Straton Kimario",
+    "short_name": "Elisha",
+    "role": "Software Developer",
+    "roles": ["Full-stack developer", "Django & React engineer", "Git workflow nerd", "Linux tinkerer"],
+    "location": "Arusha, Tanzania",
+    "timezone": "Africa/Dar_es_Salaam",
+    "available": true,
+    "availability": "Open to opportunities & internships",
+    "intro": "Self-driven developer from Arusha, Tanzania — building clean full-stack applications, mastering Git collaboration, and engineering reliable systems and web platforms.",
+    "about": [
+      "I'm Elisha Straton Kimario — analytical, disciplined, and driven by a passion for clean code and modern technology. I approach every project with a calm, problem-solving mindset built through practice and structure.",
+      "From configuring Linux environments to designing full-stack architectures with Django and React, I care about getting things right and building software that genuinely makes a difference."
+    ],
+    "email": "elishastraton1@gmail.com",
+    "phone": "+255 747 335 883",
+    "whatsapp": "https://wa.me/255747335883",
+    "github": "https://github.com/stratton6",
+    "cv": "/assets/Elisha-Straton-CV.pdf",
+    "photo": "/assets/elisha.webp",
+    "stats": [
+      {"value": 3, "suffix": "+", "label": "Live projects"},
+      {"value": 5, "suffix": "", "label": "Programming languages"},
+      {"value": 2, "suffix": "", "label": "Daily operating systems"},
+      {"value": 100, "suffix": "%", "label": "Commitment to improving"}
+    ],
+    "traits": [
+      {"title": "Analytical thinker", "text": "Scientific, structured approach — no guesswork, just logic and precision."},
+      {"title": "Git-first mindset", "text": "Branching, PRs, conflict resolution, and clean semantic commit history."},
+      {"title": "Self-directed learner", "text": "Rapidly masters frameworks through docs, community, and relentless practice."},
+      {"title": "Well organised", "text": "Understands the infrastructure beneath the app — shell, services, storage."}
+    ]
+  },
+  "skills": [
+    {"group": "Languages", "name": "HTML5 & CSS3", "level": 92},
+    {"group": "Languages", "name": "JavaScript ES6+", "level": 85},
+    {"group": "Languages", "name": "Python", "level": 82},
+    {"group": "Languages", "name": "Bash scripting", "level": 76},
+    {"group": "Languages", "name": "C++ fundamentals", "level": 68},
+    {"group": "Frameworks & tools", "name": "Git & GitHub", "level": 90},
+    {"group": "Frameworks & tools", "name": "Tailwind CSS", "level": 84},
+    {"group": "Frameworks & tools", "name": "Django", "level": 78},
+    {"group": "Frameworks & tools", "name": "React", "level": 74},
+    {"group": "Frameworks & tools", "name": "PostgreSQL", "level": 66},
+    {"group": "Systems & admin", "name": "Windows & Linux", "level": 82},
+    {"group": "Systems & admin", "name": "Linux administration", "level": 79},
+    {"group": "Systems & admin", "name": "Shell configuration", "level": 77},
+    {"group": "Systems & admin", "name": "Service management", "level": 72}
+  ],
+  "tools": ["Python", "JavaScript", "React", "Django", "Django REST", "Three.js", "Tailwind", "Git", "GitHub Actions", "GitHub Pages", "PostgreSQL", "Bash", "C++", "Fedora", "Ubuntu", "systemd", "SSH", "Neovim", "HTML", "CSS", "Linux", "Vite"],
+  "projects": [
+    {
+      "title": "Tabora Boys' Secondary School website",
+      "kicker": "Django · Full-stack · Live",
+      "category": "web",
+      "year": "",
+      "description": "Designed and built the official school website with Django — responsive layout, dynamic content management and optimised delivery for a real community of students and parents.",
+      "tags": ["Django", "Python", "HTML/CSS", "Responsive"],
+      "url": "https://taboraboys.org",
+      "link_label": "Visit live site",
+      "status": "live"
+    },
+    {
+      "title": "Personal portfolio — elishastraton.org",
+      "kicker": "React · Django · Three.js",
+      "category": "web",
+      "year": "2026",
+      "description": "This site. A Django REST API feeding a React front end with a real-time 3D scene, smooth scroll choreography, a command palette and a contact pipeline that lands straight in my inbox.",
+      "tags": ["React", "Django REST", "Three.js", "GSAP"],
+      "url": "https://github.com/stratton6",
+      "link_label": "View on GitHub",
+      "status": "live"
+    },
+    {
+      "title": "JA Digital Entrepreneurship Program",
+      "kicker": "Tech assistant · 2024",
+      "category": "programs",
+      "year": "2024",
+      "description": "Served as tech assistant in the Junior Achievement Tanzania program — applying digital solutions to real-world business modelling challenges alongside fellow participants.",
+      "tags": ["JA Tanzania", "Digital strategy", "Certificate"],
+      "url": "",
+      "link_label": "",
+      "status": "done"
+    },
+    {
+      "title": "Django + React full-stack app",
+      "kicker": "In progress",
+      "category": "web",
+      "year": "2026",
+      "description": "A production-quality app exploring Django REST Framework with a React front end — JWT auth, PostgreSQL relational data and full CRUD operations.",
+      "tags": ["Django REST", "React", "PostgreSQL", "JWT"],
+      "url": "",
+      "link_label": "Coming soon",
+      "status": "building"
+    }
+  ],
+  "timeline": [
+    {"period": "2024 — 2026", "title": "Tabora Boys' Secondary School", "org": "Advanced level", "kind": "education", "text": "Developed a rigorous analytical and problem-solving mindset that shapes how I architect software, debug systems and approach every engineering challenge."},
+    {"period": "2024", "title": "Digital Entrepreneurship Program", "org": "Junior Achievement Tanzania", "kind": "certification", "text": "Digital marketing, financial literacy and tech-driven business. Technical lead role."},
+    {"period": "Ongoing", "title": "Linux system administration", "org": "Self-study · Linux Foundation", "kind": "certification", "text": "Shell configuration, networking and service management on Fedora and Ubuntu."},
+    {"period": "Ongoing", "title": "Git & GitHub collaboration", "org": "GitHub learning & practice", "kind": "certification", "text": "Branching, PR reviews, rebase workflows, conflict resolution and GitHub Actions."},
+    {"period": "2020 — 2023", "title": "Edmund Rice Sinon Secondary School", "org": "Ordinary level", "kind": "education", "text": "Active in science club exhibitions and mathematics competitions. Started independent programming and web development — the spark that ignited everything since."}
+  ]
+}

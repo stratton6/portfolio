@@ -1,0 +1,26 @@
+import { useEffect, useRef } from 'react'
+import { gsap } from '../lib/scroll'
+
+// Pulls its child toward the pointer while hovered (fine pointers only).
+export default function Magnetic({ children, strength = 0.35 }) {
+  const ref = useRef()
+  useEffect(() => {
+    const el = ref.current
+    if (!window.matchMedia('(pointer: fine)').matches) return
+    const x = gsap.quickTo(el, 'x', { duration: 0.6, ease: 'elastic.out(1, 0.4)' })
+    const y = gsap.quickTo(el, 'y', { duration: 0.6, ease: 'elastic.out(1, 0.4)' })
+    const move = (e) => {
+      const r = el.getBoundingClientRect()
+      x((e.clientX - r.left - r.width / 2) * strength)
+      y((e.clientY - r.top - r.height / 2) * strength)
+    }
+    const out = () => { x(0); y(0) }
+    el.addEventListener('pointermove', move)
+    el.addEventListener('pointerleave', out)
+    return () => {
+      el.removeEventListener('pointermove', move)
+      el.removeEventListener('pointerleave', out)
+    }
+  }, [strength])
+  return <span className="magnetic" ref={ref}>{children}</span>
+}
